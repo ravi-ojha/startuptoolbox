@@ -617,6 +617,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Midjourney](https://www.midjourney.com/) - AI image generation.
 * [ElevenLabs](https://elevenlabs.io/) - AI voice generation and cloning.
 * [botprompts.fyi](https://botprompts.fyi/) - Describe an intent, get a structured agent recipe.
+* [Off Grid AI Pro](https://getoffgridai.co/pro/) - Meeting notes without a bot, dictation and writing help that run on-device. Paid, closed source.
 
 ## Marketing and growth
 
