@@ -648,6 +648,7 @@ via Amazon SES.
 * [QuickEmailVerification](https://quickemailverification.com/) - Email Verification Service.
 * [Emailable](https://emailable.io/) - Automated email verification.
 * [EmailListVerify](https://www.emaillistverify.com/) - Get rid of spam traps, hard bounces, disposable or catch-all emails without breaking your budget.
+* [ZeroBounce](https://www.zerobounce.net/) - Email validation and list cleaning with spam trap, catch-all and disposable detection.
 
 #### Email templates
 
