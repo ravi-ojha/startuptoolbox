@@ -471,6 +471,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Bugsee](https://www.bugsee.com/) [_[PH]_](https://www.producthunt.com/posts/bugsee-2) - See video, network & logs leading up to bugs or crashes. For iOS and Android apps.
 * [Logrocket](https://logrocket.com/) [_[PH]_](https://www.producthunt.com/posts/logrocket) - See video, network & logs leading up to bugs in your app.
 * [Shake](https://www.shakebugs.com/) [_[PH]_](https://www.producthunt.com/posts/shake-sdk) - Bug reporting and tracking tool for mobile apps.
+* [LogBrew](https://logbrew.co/) - Error tracking with the logs, traces, and affected users behind each bug, plus an MCP server for AI agents.
 
 ### Log inspectors
 
