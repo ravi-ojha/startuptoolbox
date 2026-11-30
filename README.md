@@ -418,6 +418,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Remote](https://remote.com/) - Global employment and payroll for distributed teams.
 * [Gusto](https://gusto.com/) [_[PH]_](https://www.producthunt.com/posts/gusto-2) - Payroll, benefits, and HR.
 * [Jazzhr](https://www.jazzhr.com/) [_[PH]_](https://www.producthunt.com/posts/jazz-hr) - Streamline every stage of your recruitment process.
+* [MultiStatePayrollSheet](https://github.com/hanzili/multistate-w2-reciprocity-suta-cli) - Offline zero-dependency MIT Node.js CLI for US 50-state payroll reciprocity forms, Convenience Rule double-tax checks, and 2026/2027 SUTA/FUTA wage caps.
 
 ## Forms and surveys
 
