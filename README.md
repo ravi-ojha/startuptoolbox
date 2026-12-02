@@ -617,6 +617,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Midjourney](https://www.midjourney.com/) - AI image generation.
 * [ElevenLabs](https://elevenlabs.io/) - AI voice generation and cloning.
 * [botprompts.fyi](https://botprompts.fyi/) - Describe an intent, get a structured agent recipe.
+* [Orkas](https://orkas.ai/use/automate-workspace/?source=gh_ravitoolbox) - Open-source desktop workspace for coordinating specialist AI agents, project files, and repeatable startup workflows.
 
 ## Marketing and growth
 
