@@ -1111,6 +1111,7 @@ via Amazon SES.
 * [Indie Hackers](https://indiehackers.com) [_[PH]_](https://www.producthunt.com/posts/indie-hackers) - Community and stories from bootstrapped founders. 💙
 * [Places to Post a Startup](https://github.com/mmccaff/PlacesToPostYourStartup) - Community-maintained list of places to announce a launch.
 * [Startup Promotion List](https://github.com/trekhleb/promote-your-next-startup) - Another curated list of launch and promotion channels.
+* [SitePatent](https://sitepatent.com/) - Directory of startups, tools and online products, organized by category and tech stack.
 
 ## Other
 
