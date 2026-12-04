@@ -1054,6 +1054,7 @@ via Amazon SES.
 * [Chorus](https://www.chorus.ai/) - Conversation intelligence for sales calls. Now part of ZoomInfo.
 * [Hunter](https://hunter.io/) [_[PH]_](https://www.producthunt.com/posts/hunter) - Find and verify professional email addresses.
 * [Reply](https://reply.io/) - Sales engagement and sequencing.
+* [MimikFlow](https://mimikflow.com/) - AI SDR that finds hot leads from buying signals, follows up on LinkedIn, email and WhatsApp, and books meetings.
 
 ### CRM
 
