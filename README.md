@@ -275,6 +275,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Artboard Studio](https://artboard.studio/) [_[PH]_](https://www.producthunt.com/posts/artboard-studio-2-0) - Online graphic design app mainly focused on product mockups.
 * [ScreenPeek](https://screenpeek.io/) [_[PH]_](https://www.producthunt.com/posts/screenpeek) - Paste URL, create device mockup.
 * [ScreenSpace](https://www.screenspace.io/) [_[PH]_](https://www.producthunt.com/posts/screenspace-studio) - Create quality 3D device videos in minutes.
+* [XShots](https://selfark.com/xshots/) - Native macOS app for designing and localizing app-store screenshot sets. Paid, with three-day trial.
 
 ### Other design tools
 
