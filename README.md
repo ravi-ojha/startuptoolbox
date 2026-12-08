@@ -335,6 +335,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Podia](https://podia.com) [_[PH]_](https://www.producthunt.com/posts/podia-2) - Easily sell memberships, online courses & digital downloads.
 * [Sellfy](https://sellfy.com) [_[PH]_](https://www.producthunt.com/posts/sellfy-v3) - E-commerce platform for creators.
 * [Braintree](https://www.braintreepayments.com/) [_[PH]_](https://www.producthunt.com/posts/braintree) - Accept payments online a division of PayPal.
+* [IMBA Wallet](https://imbawallet.com) - USDT-funded virtual Visa/Mastercard cards (Apple Pay/Google Pay), 150+ country travel eSIMs, and B2B Ed25519 API/MCP.
 * [Recurly](https://recurly.com/) [_[PH]_](https://www.producthunt.com/posts/recurly) - Subscription billing automation.
 * [Square](https://squareup.com) - Online and offline payment solutions.
 * [Paypal](https://paypal.com) [_[PH]_](https://www.producthunt.com/posts/paypal-for-business) - Accept payments online.
