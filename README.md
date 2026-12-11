@@ -1054,6 +1054,7 @@ via Amazon SES.
 * [Chorus](https://www.chorus.ai/) - Conversation intelligence for sales calls. Now part of ZoomInfo.
 * [Hunter](https://hunter.io/) [_[PH]_](https://www.producthunt.com/posts/hunter) - Find and verify professional email addresses.
 * [Reply](https://reply.io/) - Sales engagement and sequencing.
+* [Leadsets](https://www.leadsets.ai/) - B2B contact and company data for AI agents over MCP and REST API.
 
 ### CRM
 
