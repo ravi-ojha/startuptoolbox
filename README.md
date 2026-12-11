@@ -341,6 +341,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Dwolla](https://www.dwolla.com/) - Payment platform for technologists.
 * [Paymentwall](https://www.paymentwall.com) - Payments platform to accept payments and prevent fraud.
 * [Fastspring](https://fastspring.com/) - Subscriptions & payments for companies selling software, content or apps online.
+* [Doc Tool Shed](https://doctoolshed.com/invoice/) - Generate an itemized invoice and download it as a PDF or an editable Word document.
 
 ## User analytics and reporting
 
