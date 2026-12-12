@@ -769,6 +769,7 @@ via Amazon SES.
 * [Gain](https://gainapp.com/) - Social media and content collaboration for agencies.
 * [Swello](https://swello.com/) - Social media scheduling and analytics.
 * [Postfity](https://postfity.com/) - With our post scheduler you can manage social networks, schedule posts and engage your audiences.
+* [Chime Scheduler](https://schedule.getchime.co/) - Schedule posts to LinkedIn, X, Bluesky and 12 more networks from ChatGPT, Claude or other AI apps. Free, except X posts at 5 cents each.
 
 #### Instagram tools
 
