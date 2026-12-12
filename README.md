@@ -776,6 +776,7 @@ via Amazon SES.
 * [MightyScout](https://mightyscout.com/) [_[PH]_](https://www.producthunt.com/posts/mightyscout) - Instagram influencer search and analytics.
 * [Later](https://later.com/) - Visual planner for Instagram, TikTok, and other social channels.
 * [Storyheap](https://storyheap.com/) [_[PH]_](https://www.producthunt.com/posts/storyheap) - Instagram Stories analytics.
+* [Nolyn campaign report](https://www.nolyn.ai/tools/influencer-campaign-report) - Groups public campaign posts by creator and summarizes their performance.
 ### Track mentions
 
 * [Mention](https://mention.com) [_[PH]_](https://www.producthunt.com/posts/mention-influencers-dashboard) - Track brand mentions across the web and social. 💙
