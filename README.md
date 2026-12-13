@@ -1075,6 +1075,7 @@ via Amazon SES.
 * [vCita](http://www.vcita.com/) [_[PH]_](https://www.producthunt.com/posts/vcita) - Client management for service businesses.
 * [HelpShift](https://www.helpshift.com/) [_[PH]_](https://www.producthunt.com/posts/helpshift) - In-app customer service for mobile apps.
 * [Nutshell](https://www.nutshell.com/) - Simple CRM for small sales teams.
+* [Lead Scorer](https://lead-scorer.com/mcp-server) - MCP workspace for market monitoring, approved LinkedIn scheduling, prospect qualification, and sales opportunity tracking.
 
 ## Communities
 
