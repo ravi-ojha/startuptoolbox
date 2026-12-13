@@ -783,6 +783,7 @@ via Amazon SES.
 * [BrandMentions](https://brandmentions.com/) [_[PH]_](https://www.producthunt.com/posts/brandmentions-2-0) - Track brand mentions across the web and social.
 * [Alerts by Google](https://www.google.com/alerts#) [_[PH]_](https://www.producthunt.com/posts/google-alerts) - Email alerts when Google finds new results for a query.
 * [Brand24](https://brand24.com/) [_[PH]_](https://www.producthunt.com/posts/brand24) - Media monitoring for brand mentions and sentiment.
+* [Buzzsift](https://sociallisteningai.com/) - Social listening reports on brand or competitor across TikTok, Reddit, YouTube, Instagram and X, with linked quotes. Paid per report.
 ### Affiliate
 
 * [Everflow](https://everflow.io/) - Affiliate and partner tracking platform.
