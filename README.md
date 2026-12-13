@@ -1032,6 +1032,7 @@ via Amazon SES.
 * [YourFirstInvestor](https://yourfirstinvestor.com/) [_[PH]_](https://www.producthunt.com/posts/yourfirstinvestor) - Directory of angel investors.
 * [InvestorList](https://investorlist.co/) [_[PH]_](https://www.producthunt.com/posts/investor-list) - Curated investor lists.
 * [f6s](https://www.f6s.com/) [_[PH]_](https://www.producthunt.com/posts/f6s) - Startup programs, grants, and jobs.
+* [First Check Atlas by Creditable](https://creditable.vc/first-check) - Search pre-seed and seed investments and find official pitch routes.
 ### Crowdfunding
 
 * [Appsumo](https://appsumo.com) - Lifetime deals and software marketplace for founders.
