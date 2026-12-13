@@ -1001,6 +1001,7 @@ via Amazon SES.
 
 * [GDPR kit by Iubenda](https://www.iubenda.com/en/gdpr) [_[PH]_](https://www.producthunt.com/posts/iubenda-for-gdpr) - Privacy and cookie policy generator with GDPR coverage.
 * [GDPR kit by Mailjet](https://www.mailjet.com/blog/guide/gdpr-resource-kit) [_[PH]_](https://www.producthunt.com/posts/gdpr-sos-kit-for-marketers) - GDPR resource kit for marketers.
+* [TrustConsent](https://www.trustcomponent.com/en/products/consent) - Cookie banner, script controls and consent records for websites.
 ### Invoicing
 
 * [Invoicely](https://invoicely.com/) - Online invoicing and billing.
