@@ -769,6 +769,7 @@ via Amazon SES.
 * [Gain](https://gainapp.com/) - Social media and content collaboration for agencies.
 * [Swello](https://swello.com/) - Social media scheduling and analytics.
 * [Postfity](https://postfity.com/) - With our post scheduler you can manage social networks, schedule posts and engage your audiences.
+* [BulkPublish](https://www.bulkpublish.com/) - Schedule and publish posts to 15 social networks, with REST API and hosted MCP server.
 
 #### Instagram tools
 
