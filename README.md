@@ -648,6 +648,7 @@ via Amazon SES.
 * [QuickEmailVerification](https://quickemailverification.com/) - Email Verification Service.
 * [Emailable](https://emailable.io/) - Automated email verification.
 * [EmailListVerify](https://www.emaillistverify.com/) - Get rid of spam traps, hard bounces, disposable or catch-all emails without breaking your budget.
+* [Email Validation LLC](https://email-validation.org/) - Check single addresses in the browser or verify uploaded email lists using prepaid credits.
 
 #### Email templates
 
