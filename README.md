@@ -959,6 +959,7 @@ via Amazon SES.
 * [Happy.tools](https://happy.tools/) - Internal tools and ops software.
 * [Bynder](https://www.bynder.com/) [_[PH]_](https://www.producthunt.com/posts/bynder-4) - Digital asset management.
 * [Docsend](https://www.docsend.com/) [_[PH]_](https://www.producthunt.com/posts/docsend-2) - Share docs with view analytics. Now part of Dropbox.
+* [Standup Tools](https://standup.tools/) - Shared speaker queue and task board for live standups, plus collaborative retrospectives.
 ## Build a chatbot
 
 * [ChatFuel](https://chatfuel.com/) [_[PH]_](https://www.producthunt.com/posts/chatfuel) - Chatbots for Messenger and Instagram.
