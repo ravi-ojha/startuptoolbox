@@ -418,6 +418,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Remote](https://remote.com/) - Global employment and payroll for distributed teams.
 * [Gusto](https://gusto.com/) [_[PH]_](https://www.producthunt.com/posts/gusto-2) - Payroll, benefits, and HR.
 * [Jazzhr](https://www.jazzhr.com/) [_[PH]_](https://www.producthunt.com/posts/jazz-hr) - Streamline every stage of your recruitment process.
+* [2027 employer of record fees](https://founden-bot.github.io/besteor-global-employment-data/countries/) - Compare monthly fees and first-year hiring budgets across 30 countries.
 
 ## Forms and surveys
 
