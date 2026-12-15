@@ -759,6 +759,7 @@ via Amazon SES.
 * [Fastory](https://www.fastory.io/) [_[PH]_](https://www.producthunt.com/posts/fastory) - Craft stunning Instagram stories, share them everywhere.
 * [Keyhole](https://keyhole.co/) [_[PH]_](https://www.producthunt.com/posts/keyhole) - Realtime hashtag tracking for Twitter, Facebook, etc.
 * [SocialInsider](https://www.socialinsider.io/) [_[PH]_](https://www.producthunt.com/posts/socialinsider) - Social media analytics & benchmarking tool for agencies.
+* [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform and REST API with free real-time brand diagnostics, subreddit rule pre-checks, scheduled posting, logged-out visibility verification, daily post impression screenshots, and 48h-30d retention warranties.
 
 #### Planners (content managers and schedulers)
 
