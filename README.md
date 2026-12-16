@@ -746,6 +746,7 @@ via Amazon SES.
 * [Touchcast](https://www.touchcast.com/) [_[PH]_](https://www.producthunt.com/posts/touchcast) - Create an interactive presentation that mixes video with web content.
 * [Biteable](https://biteable.com/) - Create a video from the huge selection of surefire templates.
 * [Doodly](https://www.doodly.com/) [_[PH]_](https://www.producthunt.com/posts/doodly) - Create your own doodle video in just 60 seconds.
+* [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation platform for creators and teams.
 
 ### Social media management (SMM)
 
