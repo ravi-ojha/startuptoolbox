@@ -617,6 +617,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Midjourney](https://www.midjourney.com/) - AI image generation.
 * [ElevenLabs](https://elevenlabs.io/) - AI voice generation and cloning.
 * [botprompts.fyi](https://botprompts.fyi/) - Describe an intent, get a structured agent recipe.
+* [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Remote MCP server, 5 Agent Skills, and 41 free clinical and nutrition calculators across 15 languages.
 
 ## Marketing and growth
 
