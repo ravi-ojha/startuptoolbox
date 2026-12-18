@@ -577,6 +577,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Shoutem](https://new.shoutem.com/) [_[PH]_](https://www.producthunt.com/posts/shoutem-v5) - Create React Native, cross-platform mobile apps easily.
 * [Appgyver](https://www.appgyver.com/) [_[PH]_](https://www.producthunt.com/posts/appgyver-composer-2) - Visual builder for rapidly building enterprise apps.
 * [Appinstitute](https://appinstitute.com/) [_[PH]_](https://www.producthunt.com/posts/appinstitute) - Create iOS & Android apps quickly with no coding.
+* [Krut AI](https://krut.ai/) - Describe app in plain English and get full-stack web app with sign-in, database and hosting on your own domain.
 
 ### Comments as a service
 
