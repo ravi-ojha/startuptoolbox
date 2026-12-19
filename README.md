@@ -1044,6 +1044,7 @@ via Amazon SES.
 
 * [Apollo](https://www.apollo.io/) - B2B contact data and sales engagement platform.
 * [Instantly](https://instantly.ai/) - Cold email outreach at scale.
+* [traxy](https://traxy.ai/) - AI GTM engine for B2B teams for ICP prospecting, contact enrichment, and LinkedIn and email outbound campaigns.
 * [Persist IQ](https://www.persistiq.com/) [_[PH]_](https://www.producthunt.com/posts/persistiq) - Sales engagement and sequencing.
 * [Mailshake](https://mailshake.com/) [_[PH]_](https://www.producthunt.com/posts/mailshake-2) - Cold email outreach.
 * [Outreach](https://www.outreach.io/) - Sales engagement platform.
