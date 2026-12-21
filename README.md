@@ -923,6 +923,7 @@ via Amazon SES.
 * [SimpleNote](https://simplenote.com/) [_[PH]_](https://www.producthunt.com/posts/simplenote) - Fast, cross-platform notes.
 * [Tettra](https://tettra.co/) [_[PH]_](https://www.producthunt.com/posts/tettra-2-0) - Internal wiki for teams that live in Slack.
 * [OneNote](https://www.onenote.com) [_[PH]_](https://www.producthunt.com/posts/onenote-for-mac) - Notebooks from Microsoft.
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 ### Email inbox
 
 * [Superhuman](https://superhuman.com/) - Fast email client for teams that live in inbox.
