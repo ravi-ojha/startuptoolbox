@@ -997,6 +997,7 @@ via Amazon SES.
 * [Pancake](https://www.pancakeapp.com/) [_[PH]_](https://www.producthunt.com/posts/pancake) - Invoicing and proposals for freelancers.
 * [ZipBooks](https://zipbooks.com/) [_[PH]_](https://www.producthunt.com/posts/zipbooks-3) - Accounting and invoicing.
 * [Freeagent](https://www.freeagent.com/) [_[PH]_](https://www.producthunt.com/posts/freeagent) - Accounting for UK freelancers and small companies.
+* [Accessibility Statement Generator by Site Access Check](https://siteaccesscheck.com/en/accessibility-statement-generator) - Free WCAG 2.2 accessibility statement for European Accessibility Act compliance, with optional import of automated scan results as known limitations.
 ### GDPR
 
 * [GDPR kit by Iubenda](https://www.iubenda.com/en/gdpr) [_[PH]_](https://www.producthunt.com/posts/iubenda-for-gdpr) - Privacy and cookie policy generator with GDPR coverage.
