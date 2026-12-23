@@ -752,6 +752,7 @@ via Amazon SES.
 * [Typefully](https://typefully.com/) - Write, schedule, and analyze posts on X and LinkedIn.
 * [Tweetdeck](https://tweetdeck.twitter.com/) [_[PH]_](https://www.producthunt.com/posts/tweetdeck-2) - TweetDeck offers a more convenient Twitter experience by letting you view multiple timelines in one easy interface.
 * [Hootsuite](https://hootsuite.com/) - Manage all your social media in one place.
+* [PostEverywhere](https://posteverywhere.ai/) - Schedule and publish posts to every major social network from one calendar, with AI caption help.
 * [Quuu](https://quuu.co/) [_[PH]_](https://www.producthunt.com/posts/quuu-3) - Place to go to find hand-picked quality content to share on social media.
 * [EmbedSocial](https://embedsocial.com/) - Display social media feeds, photo galleries and reviews on any website.
 * [CrowdFire](https://www.crowdfireapp.com/) [_[PH]_](https://www.producthunt.com/posts/crowdfire-3-0) - Directive and automation for Twitter.
