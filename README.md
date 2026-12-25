@@ -746,6 +746,7 @@ via Amazon SES.
 * [Touchcast](https://www.touchcast.com/) [_[PH]_](https://www.producthunt.com/posts/touchcast) - Create an interactive presentation that mixes video with web content.
 * [Biteable](https://biteable.com/) - Create a video from the huge selection of surefire templates.
 * [Doodly](https://www.doodly.com/) [_[PH]_](https://www.producthunt.com/posts/doodly) - Create your own doodle video in just 60 seconds.
+* [aivd.ai](https://aivd.ai) - Multi-model AI video studio supporting Seedance, Kling and Veo, pay-per-clip from $4.90 with no subscription.
 
 ### Social media management (SMM)
 
