@@ -1054,6 +1054,7 @@ via Amazon SES.
 * [Chorus](https://www.chorus.ai/) - Conversation intelligence for sales calls. Now part of ZoomInfo.
 * [Hunter](https://hunter.io/) [_[PH]_](https://www.producthunt.com/posts/hunter) - Find and verify professional email addresses.
 * [Reply](https://reply.io/) - Sales engagement and sequencing.
+* [LinkedCamp](https://www.linkedcamp.com/) - LinkedIn and email outreach campaigns with a unified inbox.
 
 ### CRM
 
