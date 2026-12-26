@@ -769,6 +769,7 @@ via Amazon SES.
 * [Gain](https://gainapp.com/) - Social media and content collaboration for agencies.
 * [Swello](https://swello.com/) - Social media scheduling and analytics.
 * [Postfity](https://postfity.com/) - With our post scheduler you can manage social networks, schedule posts and engage your audiences.
+* [Sofia](https://www.sofia-post.com/en) - Turn product photos into social posts and schedule them across networks.
 
 #### Instagram tools
 
