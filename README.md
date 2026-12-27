@@ -812,6 +812,7 @@ via Amazon SES.
 * [Smile](https://smile.io/) - Loyalty and rewards programs for e-commerce.
 * [ReferralCandy](https://www.referralcandy.com/) - Referral marketing for online stores.
 * [Viral-loops](https://viral-loops.com/) [_[PH]_](https://www.producthunt.com/posts/viral-loops-for-startups) - Referral campaign software for launches and waitlists.
+* [SuperMacaw](https://supermacaw.com/) - Track affiliate referrals and commissions for SaaS and mobile apps.
 ### Other marketing tools
 
 * [WebEngage](https://webengage.com/) - Retention and lifecycle marketing platform.
