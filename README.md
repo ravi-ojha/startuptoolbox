@@ -135,6 +135,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [Tilda](https://tilda.cc) [_[PH]_](https://www.producthunt.com/posts/tilda-publishing) - Powerful landing page builder.
 * [Carrd](https://carrd.co) [_[PH]_](https://www.producthunt.com/posts/carrd) - Slick and cheap site builder. Made by an indie.
 * [Strikingly](https://www.strikingly.com/) [_[PH]_](https://www.producthunt.com/posts/strikingly) - Website builder created by YC alumni.
+* [AgencyX](https://agencyx.dev) - Website builder for small businesses, edited by clicking, with AI assistant or from AI agents over MCP.
 
 ### Static generators
 
