@@ -1014,6 +1014,7 @@ via Amazon SES.
 * [Slimvoice](https://slimvoice.co/) [_[PH]_](https://www.producthunt.com/posts/slimvoice) - Minimal invoicing.
 * [Invoicing by Hellobonsai](https://www.hellobonsai.com/freelance-invoice) - Invoices, contracts, and proposals for freelancers.
 * [Docsumo](https://docsumo.com) [_[PH]_](https://www.producthunt.com/posts/docsumo) - Extract data from invoices and other documents with AI.
+* [InvoiceVan Cleaning Invoice Template](https://invoicevan.com/cleaning-invoice-template) - Itemize cleaning visits and extras, log deposits and show the balance due.
 
 ### Documents
 
