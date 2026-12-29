@@ -979,6 +979,7 @@ via Amazon SES.
 * [Namechk](https://namechk.com/) [_[PH]_](https://www.producthunt.com/posts/namechk) - Check username and domain availability in one place.
 * [NamingMatters](https://www.namingmatters.com/) [_[PH]_](https://www.producthunt.com/posts/naming-matters) - Trademark-aware name search.
 * [Naminum](http://www.naminum.com/) [_[PH]_](https://www.producthunt.com/posts/naminum) - Business-name generator.
+* [Findadomain.name](https://findadomain.name/) - Business-name ideas from plain description, checked live for free domains.
 ### Other 
 
 * [Trademark Search by Marcaria](https://trademark-search.marcaria.com/en) - 1 search without signing up per IP.
