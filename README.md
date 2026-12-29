@@ -1054,6 +1054,7 @@ via Amazon SES.
 * [Chorus](https://www.chorus.ai/) - Conversation intelligence for sales calls. Now part of ZoomInfo.
 * [Hunter](https://hunter.io/) [_[PH]_](https://www.producthunt.com/posts/hunter) - Find and verify professional email addresses.
 * [Reply](https://reply.io/) - Sales engagement and sequencing.
+* [clinko.ai](https://clinko.ai/en/tools/match-brief) - Turn customer interview criteria into short introduction requests for mutual contacts.
 
 ### CRM
 
