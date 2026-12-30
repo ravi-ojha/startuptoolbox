@@ -605,6 +605,7 @@ The curated, crowdsourced collection of tools for startup makers.
 * [UserTesting](https://www.usertesting.com/) [_[PH]_](https://www.producthunt.com/posts/usertesting-2) - Get feedback on your website and product.
 * [Lyssna](https://www.lyssna.com/) - Test designs and mockups on real people. Formerly UsabilityHub.
 * [Userbrain](https://userbrain.net/) [_[PH]_](https://www.producthunt.com/posts/userbrain) - Weekly videos of users testing your site.
+* [Frank AI Researcher](https://www.hifrank.ai/) - AI voice interviews with customers, optional participant video, and 50+ interview languages.
 
 ## AI
 
