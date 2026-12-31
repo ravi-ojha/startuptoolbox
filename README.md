@@ -804,6 +804,7 @@ via Amazon SES.
 
 * [Goa.marketing](https://www.goa.marketing/) - Get actionable data insights on your paid Search in Google Ads.
 * [Skai](https://skai.io/) - Paid media intelligence across search, social, and commerce. Formerly Kenshoo.
+* [Pipeyield Skills](https://github.com/Pipeyield/pipeyield-review) - Free open source (MIT) Google Ads skills for AI agents: keywords, negative keywords, budget and cost per lead.
 
 ### Affiliates
 
