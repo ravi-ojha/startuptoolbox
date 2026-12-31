@@ -804,6 +804,7 @@ via Amazon SES.
 
 * [Goa.marketing](https://www.goa.marketing/) - Get actionable data insights on your paid Search in Google Ads.
 * [Skai](https://skai.io/) - Paid media intelligence across search, social, and commerce. Formerly Kenshoo.
+* [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?src=github&t=launch) - Check which searches Google Ads negative keywords would block before publishing changes.
 
 ### Affiliates
 
