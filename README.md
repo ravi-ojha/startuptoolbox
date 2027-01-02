@@ -746,6 +746,7 @@ via Amazon SES.
 * [Touchcast](https://www.touchcast.com/) [_[PH]_](https://www.producthunt.com/posts/touchcast) - Create an interactive presentation that mixes video with web content.
 * [Biteable](https://biteable.com/) - Create a video from the huge selection of surefire templates.
 * [Doodly](https://www.doodly.com/) [_[PH]_](https://www.producthunt.com/posts/doodly) - Create your own doodle video in just 60 seconds.
+* [GenPlenty](https://genplenty.com/) - Animate product photos with text prompts and preview credit costs before rendering.
 
 ### Social media management (SMM)
 
