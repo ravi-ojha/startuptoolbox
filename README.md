@@ -1075,6 +1075,7 @@ via Amazon SES.
 * [vCita](http://www.vcita.com/) [_[PH]_](https://www.producthunt.com/posts/vcita) - Client management for service businesses.
 * [HelpShift](https://www.helpshift.com/) [_[PH]_](https://www.producthunt.com/posts/helpshift) - In-app customer service for mobile apps.
 * [Nutshell](https://www.nutshell.com/) - Simple CRM for small sales teams.
+* [obop](https://obop.dev/) - Self-hosted CRM with sales quotes and invoicing for small teams.
 
 ## Communities
 
